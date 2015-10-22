@@ -7,7 +7,7 @@ This is the official wiki for *Ari Kamlani*. For general information about me, p
     <tr>
     <td>
         <a href="Admin">
-           <img height=125 width=125 src="https://github.com/dsti/dsd/wiki/images/icons/admin.png">
+           <img height=125 width=125 src="https://github.com/akamlani/akamlani.github.io/wiki/images/icons/admin.png">
         </a>
     </td>
     <td>
@@ -19,7 +19,7 @@ This is the official wiki for *Ari Kamlani*. For general information about me, p
     <tr>
     <td>
         <a href="Projects">
-           <img height=100 width=100 src="https://github.com/dsti/dsd/wiki/images/icons/projects.png">
+           <img height=100 width=100 src="https://github.com/akamlani/akamlani.github.io/wiki/images/icons/projects.png">
         </a>
     </td>
     <td>
@@ -31,7 +31,7 @@ This is the official wiki for *Ari Kamlani*. For general information about me, p
     <tr>
     <td>
         <a href="Tips-n-Tricks">
-           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/key.png">
+           <img height=95 width=95 src="https://github.com/akamlani/akamlani.github.io/wiki/images/icons/key.png">
         </a>
     </td>
     <td>
@@ -43,7 +43,7 @@ This is the official wiki for *Ari Kamlani*. For general information about me, p
     <tr>
     <td>
         <a href="Resources">
-           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/resources.png">
+           <img height=95 width=95 src="https://github.com/akamlani/akamlani.github.io/wiki/images/icons/resources.png">
         </a>
     </td>
     <td>
@@ -55,7 +55,7 @@ This is the official wiki for *Ari Kamlani*. For general information about me, p
     <tr>
     <td>
         <a href="Research">
-           <img height=95 width=95 src="https://github.com/dsti/dsd/wiki/images/icons/research.png">
+           <img height=95 width=95 src="https://github.com/akamlani/akamlani.github.io/wiki/images/icons/research.png">
         </a>
     </td>
     <td>
