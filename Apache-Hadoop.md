@@ -1,7 +1,14 @@
 #### Apache Hadoop Configuration
 This is the default given apache configuration setup for [single-node](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html) and [cluster](http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/ClusterSetup.html) setup.  We will run in a pseudo-distributed mode for single cluster, as standalone mode (1 datanode, 1 jobtracker) adds little value.
 
+##### Single-Node
+- Copy installation scripts from local pc to remote ip
+  ```script
+  scp apachehadoop_createuser.sh ubuntu@<ip address>:/home/ubuntu/scripts
+  scp apachehadoop_install.sh ubuntu@<ip address>:/home/ubuntu/scripts
+  ```
 
+  Execute Scripts Separately: .\apachehadoop_createuser.sh, .\apachehadoop_install.sh
 - Modified Scripts
   * (etc/hadoop/hadoop-env.sh)
     ```script 
