@@ -6,6 +6,8 @@ This is the default given apache configuration setup for [single-node](http://ha
   ```script
   scp apachehadoop_createuser.sh ubuntu@<ip address>:/home/ubuntu/scripts
   scp apachehadoop_install.sh ubuntu@<ip address>:/home/ubuntu/scripts
+  scp scripts/* ubuntu@192.168.2.3:/home/ubuntu/scripts
+  scp hadoop-2.7.1.tar.gz ubuntu@192.168.2.3:/home/ubuntu/scripts
   ```
 
   Execute Scripts Separately: .\apachehadoop_createuser.sh, .\apachehadoop_install.sh
