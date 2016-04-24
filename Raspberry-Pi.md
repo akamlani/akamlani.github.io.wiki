@@ -27,7 +27,7 @@ sync
 * Find the ip address of the device (if not known), using output from initial bridge list
 ```shell
 ifconfig -a
-nmap -sP [ip address]/24 
+nmap -sP [ip address]/24
 ```
 * Default Login: ssh ubuntu@[ip address found]
 

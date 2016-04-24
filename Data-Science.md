@@ -1,10 +1,17 @@
 - Feature Engineering
-  * Explore the data visually - understand relationships
-    * How Features change with one another
-    * Curved (Polynomial Terms of a Feature)
-  * Prune features to avoid overfitting (avoid the noise)
-  * Feature Importance 
-  * Weights (coef_)
-  * Model Scoring
-- Metrics
-- Data Science Resources
+  - Explore the data visually - understand relationships
+    - How Features change with one another
+    - Curved (Polynomial Terms of a Feature)
+  - Prune features to avoid overfitting (avoid the noise)
+  - Feature Importance
+  - Weights (coef_)
+  - Model Scoring
+- Automated Data Science
+    - [machineJS](https://github.com/ClimbsRocks/machineJS)
+    - [DataRobot](https://www.datarobot.com/)
+    - [quill](https://www.narrativescience.com/quill)
+- Resources
+    - [datasciencecentral](http://www.datasciencecentral.com/group/resources/forum/topics/comprehensive-list-of-data-science-resources)
+    - [coursework, trainings](http://rocketdatascience.org/?p=216)
+- CheatSheets
+    - [kdnuggets](http://www.kdnuggets.com/2015/07/good-data-science-machine-learning-cheat-sheets.html)

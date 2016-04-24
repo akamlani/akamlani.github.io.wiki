@@ -1,9 +1,24 @@
-- Data Science
+- [Data Science](Data-Science.md)
+    - Machine Learning
+    - Visualization
 - Data Engineering
-  * [Raspberry Pi Configuration and Setup](Raspberry Pi)
-  * [Apache Hadoop MapReduce](Apache Hadoop)
-- Machine Learning
-- Visualization
-- IoT
-- Tools
-  * Spyder (Python IDE)
+    - [Raspberry Pi Configuration and Setup](Raspberry-Pi.md)
+    - [Apache Hadoop MapReduce](Apache-Hadoop.md)
+- Podcasts
+    - O'Reilly Radar
+    - Data Skeptic
+    - Linear Digressions
+    - What's The Point
+    - Talking Machines
+    - Raw Data
+    - Data Science at Home
+    - Learning Machines 101
+    - IBM Analytics Insights
+    - Data Stories
+    - Freakonomics Radio
+    - The Impact Podcast
+    - The Tim Ferriss Show
+    - Startup Podcast
+    - HBR IdeaCast
+    - IDEO Futures
+    - Innovation Hub

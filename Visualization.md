@@ -3,7 +3,7 @@
 #### R
 - Libraries: {ggplot2 vs ggvis}
 #### Python
-- Libraries: {matplotlib, pandas} 
+- Libraries: {matplotlib, pandas}
 - Viz Tutorials
   * [Matplotlib](http://matplotlib.org/users/pyplot_tutorial.html)
   * [Pandas](http://pandas.pydata.org/pandas-docs/stable/visualization.html)
