@@ -1,9 +1,9 @@
-- [Data Science](Data-Science.md)
+- [Data Science](Data-Science)
     - Machine Learning
     - Visualization
 - Data Engineering
-    - [Raspberry Pi Configuration and Setup](Raspberry-Pi.md)
-    - [Apache Hadoop MapReduce](Apache-Hadoop.md)
+    - [Raspberry Pi Configuration and Setup](Raspberry-Pi)
+    - [Apache Hadoop MapReduce](Apache-Hadoop)
 - Podcasts
     - O'Reilly Radar
     - Data Skeptic
