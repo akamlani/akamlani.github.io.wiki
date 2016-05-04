@@ -27,4 +27,3 @@
     - File > Project Structure > Modules > Dependencies
         - '+ sign' > JARS or Directories > <path to>/spark-assembly-1.6.1-hadoop2.6.0.jar
 
-### Zepellin (Minimal)
