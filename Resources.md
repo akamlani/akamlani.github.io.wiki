@@ -1,24 +1,15 @@
+#### Resources
+Various resources I collect...
+
+##### General
+- [Podcasts I listen to](Podcasts)
+##### Data Science
 - [Data Science](Data-Science)
-    - Machine Learning
-    - Visualization
-- Data Engineering
-    - [Raspberry Pi Configuration and Setup](Raspberry-Pi)
-    - [Apache Hadoop MapReduce](Apache-Hadoop)
-- Podcasts
-    - [O'Reilly Radar](https://soundcloud.com/oreilly-radar)
-    - [Data Skeptic](http://dataskeptic.com/episodes.php)
-    - [Linear Digressions](http://lineardigressions.com/)
-    - [FiveThirtyEight What's The Point](http://fivethirtyeight.com/tag/fivethirtyeight-podcasts/)
-    - [Talking Machines](http://www.thetalkingmachines.com/blog/)
-    - [Raw Data](https://soundcloud.com/rawdatapodcast)
-    - [Data Science at Home, World of Piggy](http://worldofpiggy.com/the-podcast/)
-    - [Learning Machines 101](http://www.learningmachines101.com/2016/)
-    - [IBM Analytics Insights](http://www.ibmbigdatahub.com/podcasts)
-    - [Data Stories](http://datastori.es/archive/)
-    - [Freakonomics Radio](http://freakonomics.com/archive/)
-    - [The Impact Podcast](https://soundcloud.com/the-impact-podcast)
-    - [The Tim Ferriss Show](http://fourhourworkweek.com/podcast/)
-    - [Startup Podcast](https://gimletmedia.com/show/startup/episodes/)
-    - [HBR IdeaCast](http://feeds.harvardbusiness.org/harvardbusiness/ideacast)
-    - [IDEO Futures](https://soundcloud.com/ideo-futures)
-    - [Innovation Hub](https://soundcloud.com/innovationhub)
+##### Data Engineering
+- [Raspberry Pi Configuration and Setup for Hadoop](Raspberry-Pi)
+- [Apache Hadoop MapReduce](Apache-Hadoop)
+- [Apache Spark](Apache-Spark)
+##### Design
+- [Ideo](https://www.ideo.com/)
+- [Gravity Tank](http://www.gravitytank.com/)
+- [XPLANE](http://www.xplane.com/)

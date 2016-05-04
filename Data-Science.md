@@ -1,17 +1,37 @@
-- Feature Engineering
-  - Explore the data visually - understand relationships
-    - How Features change with one another
-    - Curved (Polynomial Terms of a Feature)
-  - Prune features to avoid overfitting (avoid the noise)
-  - Feature Importance
-  - Weights (coef_)
-  - Model Scoring
+#### DATA SCIENCE Resources
+
 - Automated Data Science
     - [machineJS](https://github.com/ClimbsRocks/machineJS)
     - [DataRobot](https://www.datarobot.com/)
     - [quill](https://www.narrativescience.com/quill)
+- Artificial Intelligence
+    - [OpenAI](https://openai.com/)
+- Data Driven Journalism (DDJ)
+    - [FiveThirtyEight](http://fivethirtyeight.com/)
+- Storytelling
+    - [storytelling with data](http://www.storytellingwithdata.com/)
 - Resources
-    - [datasciencecentral](http://www.datasciencecentral.com/group/resources/forum/topics/comprehensive-list-of-data-science-resources)
-    - [coursework, trainings](http://rocketdatascience.org/?p=216)
+    - [Data Science Central](http://www.datasciencecentral.com/)
+    - [DataTau Hacker News for Data Science](http://www.datatau.com/)
+    - [Startup.ml Deep Learning News](http://news.startup.ml/)
+    - [Reddit ml](https://www.reddit.com/r/machinelearning)
+    - [Metacademy](https://www.metacademy.org/)
+    - [Stats StackExchange CrossValidated](http://stats.stackexchange.com/)
+    - [Datascience StackExchange ](http://datascience.stackexchange.com/)
+    - [Analytics Vidhya](http://www.analyticsvidhya.com/)
+    - [Data Mania](http://www.data-mania.com/)
+    - [yhat](https://www.yhat.com/)
+- Trainings
+    - [Data Science Central](http://www.datasciencecentral.com/group/resources/forum/topics/comprehensive-list-of-data-science-resources)
+    - [Rocket-Powered Data Science Coursework, Trainings](http://rocketdatascience.org/?p=216)
+- Blogs
+    - [Persontyle](http://www.persontyle.com/blog/)
+    - [Airbnb](http://nerds.airbnb.com/)
+    - [Simply Statistics](http://simplystatistics.org/newposts/)
+    - [DataScope](http://datascopeanalytics.com/blog/)
 - CheatSheets
     - [kdnuggets](http://www.kdnuggets.com/2015/07/good-data-science-machine-learning-cheat-sheets.html)
+- Stats
+    - [Simply Statistics](http://simplystatistics.org/)
+- Datasets
+    - [Awesome Public Datasets](https://github.com/stong1108/awesome-public-datasets)
