@@ -12,11 +12,15 @@
 - [IBM Analytics Insights](http://www.ibmbigdatahub.com/podcasts)
 - [Data Stories](http://datastori.es/archive/)
 - [Partially Derivative](http://www.partiallyderivative.com/)
-- [Becoming a Data Scientist](http://www.stitcher.com/podcast/becoming-a-data-scientist-podcast)
+- [Becoming a Data Scientist](http://www.becomingadatascientist.com/)
 
 ##### DESIGN
 - [IDEO Futures](https://soundcloud.com/ideo-futures)
 - [Creative Mornings](https://creativemornings.com/podcast)
+- [O'Reilly Design](https://soundcloud.com/oreilly-radar/sets/oreilly-design-podcast)
+
+##### HARDWARE
+- [O'Reilly Solid Hardware](https://soundcloud.com/oreilly-radar/sets/oreilly-solid-podcast)
 
 ##### MIXED
 - [Freakonomics Radio](http://freakonomics.com/archive/)

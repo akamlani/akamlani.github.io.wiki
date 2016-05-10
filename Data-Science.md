@@ -10,6 +10,7 @@
     - [FiveThirtyEight](http://fivethirtyeight.com/)
 - Storytelling
     - [storytelling with data](http://www.storytellingwithdata.com/)
+    - [Polygraph](http://poly-graph.co/)
 - Resources
     - [Data Science Central](http://www.datasciencecentral.com/)
     - [DataTau Hacker News for Data Science](http://www.datatau.com/)
@@ -21,6 +22,7 @@
     - [Analytics Vidhya](http://www.analyticsvidhya.com/)
     - [Data Mania](http://www.data-mania.com/)
     - [yhat](https://www.yhat.com/)
+    - [DATA SCI GUIDE](http://www.datasciguide.com/)
 - Trainings
     - [Data Science Central](http://www.datasciencecentral.com/group/resources/forum/topics/comprehensive-list-of-data-science-resources)
     - [Rocket-Powered Data Science Coursework, Trainings](http://rocketdatascience.org/?p=216)
@@ -29,8 +31,15 @@
     - [Airbnb](http://nerds.airbnb.com/)
     - [Simply Statistics](http://simplystatistics.org/newposts/)
     - [DataScope](http://datascopeanalytics.com/blog/)
+    - [IBM Big Data & Analytics Hub](http://www.ibmbigdatahub.com/blog)
+    - [Data-Mania](http://www.data-mania.com/blog/)
+    - [Data Science Dojo](http://datasciencedojo.com/blog/)
+    - [sebastienraschka](http://sebastianraschka.com/blog/index.html)
+- Books
+    - [Python Machine Learning](http://sebastianraschka.com/blog/2015/writing-pymle.html)
 - CheatSheets
     - [kdnuggets](http://www.kdnuggets.com/2015/07/good-data-science-machine-learning-cheat-sheets.html)
+    - [Data Science Central](http://www.datasciencecentral.com/profiles/blogs/20-data-science-r-python-excel-and-machine-learning-cheat-sheets)
 - Stats
     - [Simply Statistics](http://simplystatistics.org/)
 - Datasets

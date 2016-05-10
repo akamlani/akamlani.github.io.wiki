@@ -27,3 +27,7 @@
     - File > Project Structure > Modules > Dependencies
         - '+ sign' > JARS or Directories > <path to>/spark-assembly-1.6.1-hadoop2.6.0.jar
 
+
+#### Resources
+- [{spark.tc}](http://www.spark.tc/), [Github {spark.tc}](https://github.com/SparkTC)
+- [DataPalooza](http://www.spark.tc/datapalooza/)
