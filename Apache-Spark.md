@@ -29,5 +29,10 @@
 
 
 #### Resources
+- [Spark Tuning Cheatsheet](http://techsuppdiva.github.io/spark1.6.html)
 - [{spark.tc}](http://www.spark.tc/), [Github {spark.tc}](https://github.com/SparkTC)
 - [DataPalooza](http://www.spark.tc/datapalooza/)
+- [SPARKHUB Databricks](http://sparkhub.databricks.com/)
+- [Advanced Spark and TenserFlow](http://advancedspark.com/)
+- [Zeppelin Hub](https://www.zeppelinhub.com/)
+- [Personal YouTube Playlist on Apache Spark](https://www.youtube.com/playlist?list=PLg9mRPLDDu6BCbTM-GyuniFxNQo71MsIo)
